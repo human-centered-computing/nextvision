@@ -1,6 +1,7 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextVision
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Durum: planlama ve depo iskeleti. Uygulama, dağıtım, araştırma sonucu veya satın alma iddia edilmez. İlk pilot Harran Üniversitesi (kurumsal ve etik izinlere bağlı); sentetik veriyle başlanacak, çiftçiler daha sonra gönüllü katılacaktır.**
 
